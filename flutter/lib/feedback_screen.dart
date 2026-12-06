@@ -84,7 +84,10 @@ class _FeedbackScreenState extends State<FeedbackScreen> {
                       title: const Text('Include a screenshot of the screen you were on'),
                     ),
                     if (_includeScreenshot)
-                      Align(alignment: Alignment.centerLeft, child: Image.memory(widget.screenshot!, height: 200)),
+                      Align(
+                        alignment: Alignment.centerLeft,
+                        child: Image.memory(widget.screenshot!, height: 200, semanticLabel: 'Screenshot to send'),
+                      ),
                   ],
                   const SizedBox(height: 16),
                   Row(children: [

@@ -45,6 +45,9 @@ class _DemoAppState extends State<DemoApp> {
     return MaterialApp(
       title: 'Feedback demo',
       navigatorKey: _navigatorKey,
+      theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: Colors.teal)),
+      darkTheme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: Colors.teal, brightness: Brightness.dark)),
+      themeMode: ThemeMode.system,
       builder: (context, child) => RepaintBoundary(key: _screenshotKey, child: child),
       home: Scaffold(
         body: SafeArea(
